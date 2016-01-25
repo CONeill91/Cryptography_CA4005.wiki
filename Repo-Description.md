@@ -1,5 +1,3 @@
-# Cryptography & Security Protocols CA4005 | DCU CASE Final Year Module.
-
 ### Assignment 1 - Symmetric File Encryption using AES block cipher w/ password & salt.
 Mark received : 1st class honour
 
